@@ -55,4 +55,4 @@ python src\__main__.py
 
 ## 许可证
 
-本项目采用 [MIT License](LICENSE)。
+本项目采用 [MITNC-1.0 License](LICENSE)。

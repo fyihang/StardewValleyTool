@@ -55,4 +55,4 @@ python src\__main__.py
 
 ## Licença
 
-Distribuído sob a [licença MIT](LICENSE).
+Distribuído sob a [licença MITNC-1.0](LICENSE).
