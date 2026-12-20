@@ -1,3 +1,5 @@
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 # Stardew Valley Tool
 
 [English](README.md) | [简体中文](README.zh.md) | [Português](README.pt.md) | [Español](README.es.md)
